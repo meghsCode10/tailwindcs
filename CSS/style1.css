@@ -1,0 +1,41 @@
+
+a{
+    text-decoration: none;
+}
+
+h1{
+    color: rgb(145,10,128);
+    background-color: rgb(209,141,4);
+    text-align: center; /*text alignment*/ 
+    /* border: 20%;
+    border-style: solid;
+    width:50%; */
+    font-weight: 800;
+    text-decoration: wavy red underline;
+    font-size: 25px;
+}
+
+h2{
+    font-weight:normal;
+    color: blue;
+    border-color: black;
+    background-color: chartreuse;
+    text-align: center;
+    text-decoration: pink line-through;
+    letter-spacing: 50px;
+}
+  
+p{
+    text-align: justify;
+    text-decoration: blue overline;
+    /* font-weight: bold; */
+    line-height: normal;
+    font-size: 15px;
+    font-family: fantasy;
+    
+}
+
+button{
+    color: rgb(255, 0, 0);
+    background-color: rgb(0, 0, 0);
+}

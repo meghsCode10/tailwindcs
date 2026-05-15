@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins;
+}
+
+body {
+  background-color: #fff6ea;
+}
+
+.container {
+  width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+li {
+  list-style: none;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+}
+
+.nav .left-nav {
+  display: flex;
+  align-items: center;
+  margin: 20px;
+}
+
+.nav .left-nav .logo {
+  margin-left: 15px;
+}
+
+.nav .heading h2 {
+  font-weight: normal;
+}
+
+.nav .right-nav {
+  margin: 10px 60px;
+  display: flex;
+  align-items: center;
+}
+
+.nav .right-nav h4 {
+  font-weight: normal;
+  margin-right: 30px;
+}
+
+.nav .right-nav .brand {
+  display: flex;
+  background-color: #b3afaf;
+  width: 150px;
+  padding: 10px;
+  border-radius: 35px;
+}
+
+.nav .right-nav .layout {
+  display: flex;
+  justify-content: space-between;
+  background-color: #b3afaf;
+  width: 110px;
+  padding: 10px;
+  border-radius: 20px;
+  margin-left: 30px;
+}
+
+.nav .right-nav .layout .language {
+  background-color: aliceblue;
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
+}
+
+.side-bar {
+  position: fixed;
+  width: 250px;
+  height: 100%;
+  top: 80px;
+  left: 0;
+  bottom: 0;
+}
+
+.side-content {
+  margin: 20px;
+}
+
+.side-content .workspace {
+  margin-top: 25px;
+}
+
+.main-content {
+  margin-left: 270px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.main-content .para {
+  margin: 10px;
+  width: 400px;
+  height: 400px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 10px #0003;
+}

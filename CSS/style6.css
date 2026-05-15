@@ -1,0 +1,128 @@
+#container{
+    height: 300px;
+    width: 600px;
+    background-color: yellow;
+    display: inline-grid;  /*we use inline-grid to make the grid container inline from block*/
+    grid-template-rows: 50px 50px 50px 50px 50px ;
+    grid-template-columns: 200px 200px 200px;
+    grid-template-rows: repeat(3,1fr);
+    grid-template-columns: repeat(3,1fr);
+    row-gap: 10px;
+    column-gap: 10px;
+    grid-gap: 10px;
+    place-items: center;
+}
+
+.one{
+    place-self: end;
+}
+
+.one{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-column: 1/span 2;
+}
+
+.two{
+    grid-row-start:1;
+    grid-row-end:4;
+    grid-row: 1/span 3;
+
+}
+
+#container div{
+    height:50px;
+    width:100px;
+    background-color: yellowgreen;
+    border: 2px solid black;
+    text-align: center;
+}
+
+.box{
+    height: 100px;
+    width: 300px;
+    background-color: pink;
+    animation: FontAnimation 2s  ease-in 2s infinite alternate;
+    animation: ColorAnimation 2s ease-in-out 2s infinite normal;
+    animation: colAnimation 2s ease-out 2s infinite normal;
+}
+
+@keyframes WidthAnimation {
+    from{
+        font-size : 20px;
+        width: 10px;
+        background-color: pink;
+        
+        }
+    to{
+        font-size:40px;
+        width: 300px;
+        background-color: yellow;
+        border-radius: 20px;
+    }   
+}
+
+@keyframes colAnimation {
+    0%{
+        background-color: green;
+        font-size: 10px;
+        width:100px;
+    }
+    50%{
+        background-color: blueviolet;
+        font-family: 30px;
+        border-radius: 15px;
+        width:200px;
+    }
+    100%{
+        background-color: blue;
+        font-size: 50px;
+        border-radius: 25px;
+        width: 300px;
+    }
+
+}
+
+h1{
+    background-color: yellow;
+    border: 2px solid black;
+}
+
+
+@media(min-width:300px) and (max-width:600px){
+    h1{
+        background-color: red;
+        color: white;
+    }
+    div{
+        height: 100px;
+        width:100px;
+        background-color: blueviolet;
+    }
+}
+
+@media(orientation:landscape){
+h1{
+    background-color: aquamarine;
+    color: brown;
+}
+}
+
+.box{
+    height: 150px;
+    width: 150px;
+    border: 2px solid black;
+    background-color: pink;
+}
+
+.one{
+    background-color: aquamarine;
+    position: relative;
+    z-index: 1;
+}
+
+.two{
+    background-color: darksalmon;
+    position: relative;
+    bottom: 50px;
+}

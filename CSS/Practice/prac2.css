@@ -1,0 +1,56 @@
+/* *{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1{
+    color: #1b74e4;
+}
+#searchbtn{
+    color: white;
+    background-color: black;
+}
+
+.userbtn{
+    background-color: aqua;
+}
+
+#myId p{
+    color: green;
+}
+
+h1{
+    color: pink;
+}
+
+.myClass{
+    color: brown;
+}
+
+#mygreet{
+    color: yellow;
+} */
+
+/* div p{
+   background-color: #000; 
+}
+
+.para{
+    background-color: blue;
+}
+
+p{
+    background-color: green;
+} */
+
+div.greetDiv .greet{
+    color: green;
+}
+
+.greetDiv p.greet{
+    color: blue;
+}
+
+.greetDiv .greet{
+    color: red;
+}
+

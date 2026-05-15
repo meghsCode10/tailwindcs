@@ -1,0 +1,52 @@
+body{
+   
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+}
+
+
+
+nav{
+border: 2px solid black;
+border-radius: 50px;
+height: 50px;
+width: 70%;
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+
+nav img{
+   padding: 15px;
+    height: 30px;
+    width: 35px;
+    border-radius: 1px solid blue;
+    border-radius: 50% ;
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    padding: 15px;
+}
+
+nav div{
+   padding-left: 550px;
+}
+
+button{
+    margin-right: 10px;
+    background-color: rgb(148, 231, 148);
+    height: 35px;
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 20px;
+    font-size: 18px;
+    
+}
+
+.btn{
+    padding: 10px 10px;
+}
